@@ -3,15 +3,20 @@ This is the page for the project requirements. There will need to be detailed te
 # Use cases
 
 ## UC01  
-Use Case Name: Log in  
-Goal:  
-Trigger:  
+Use Case Name: Profile setting  
+  
+Goal: Be able to set details about an account's profile  
+   
+Trigger:  User clicks the profile picture  
+  
 Precondition:  
+  
 Postcondition:  
+  
 Basic Flow:  
-  
+    
 Exceptions:  
-  
+    
   
 ## UC02  
 Use Case Name: Add a new Mood  
