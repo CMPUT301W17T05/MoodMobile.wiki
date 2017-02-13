@@ -3,7 +3,7 @@ This is the page for the project requirements. There will need to be detailed te
 # Use cases
 
 ## UC01  
-Use Case Name:  Log in  
+Use Case Name: Log in  
 Goal:  
 Trigger:  
 Precondition:  
@@ -14,7 +14,7 @@ Exceptions:
   
   
 ## UC02  
-Use Case Name:  Add a new Mood  
+Use Case Name: Add a new Mood  
 Goal:  
 Trigger:  
 Precondition:  
@@ -25,7 +25,7 @@ Exceptions:
   
   
 ## UC03  
-Use Case Name:  View/Edit a Mood  
+Use Case Name: View/Edit a Mood  
 Goal:  
 Trigger:  
 Precondition:  
@@ -36,7 +36,7 @@ Exceptions:
   
   
 ## UC04  
-Use Case Name:  Delete a Mood
+Use Case Name: Delete a Mood  
 Goal:  
 Trigger:  
 Precondition:  
@@ -47,7 +47,7 @@ Exceptions:
   
   
 ## UC05  
-Use Case Name:  Filter my Moods
+Use Case Name: Filter my Moods  
 Goal:  
 Trigger:  
 Precondition:  
@@ -58,7 +58,7 @@ Exceptions:
   
   
 ## UC06  
-Use Case Name:  View friend's Moods
+Use Case Name: View friend's Moods  
 Goal:  
 Trigger:  
 Precondition:  
@@ -69,7 +69,7 @@ Exceptions:
   
   
 ## UC07  
-Use Case Name:  Add a friend
+Use Case Name: Add a friend  
 Goal:  
 Trigger:  
 Precondition:  
@@ -79,7 +79,7 @@ Basic Flow:
 Exceptions:  
   
 ## UC08  
-Use Case Name:  View Moods in map
+Use Case Name: View Moods in map  
 Goal:  
 Trigger:  
 Precondition:  
