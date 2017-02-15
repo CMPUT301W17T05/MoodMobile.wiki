@@ -1,1 +1,4 @@
-This is the page that will have the user interface mockup and storyboard. There will need to be a sequence on how different buttons and activities are used and how the user can navigate the application.
+#This will guide you through the UI of MoMo.
+### LogIn page
+
+<the pic of login page>    <the pic of create account page>
