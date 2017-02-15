@@ -55,5 +55,5 @@ This page allows users to see a map of the mood events that have locations(showi
 3. A map of mood events of every participant (showing their emotional states) if the event has a location and is within 5 km of my current location.
 
 
-The menu bar allows users to access the[Main page](#main-page) and the [Map View](#map-view).
+The menu bar allows users to access the[Main page](#main-page) and the [Following List](#following-list) page.
 
