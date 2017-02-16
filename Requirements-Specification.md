@@ -3,13 +3,15 @@
 ## UC01  
 Use Case Name: Profile setting  
   
+Primary Actor: User  
+  
 Goal: Be able to set details about an account's profile  
    
 Trigger:  User clicks the profile picture  
   
 Precondition: User already has an account and logged in.  
   
-Postcondition:  The profile setting has been updated.
+Postcondition:  The profile setting has updated.
   
 Basic Flow:  1. (User create a new account)   
   
@@ -19,7 +21,7 @@ Basic Flow:  1. (User create a new account)
   
 ************ 4. User views the current profile setting and be able to change it  
   
-************ 5. Click the save button to save the changes to elasticSearch.
+************ 5. Click the Save button to save the changes to elasticSearch.
 
     
 Exceptions:  
@@ -30,6 +32,8 @@ Exceptions:
   
 ## UC02  
 Use Case Name: Add a new Mood  
+  
+Primary Actor: User  
   
 Goal: To add a new mood related to current account into elasticSearch.  
   
@@ -47,7 +51,7 @@ Basic Flow:  1. (User create a new account)
   
 ************ 4. set the current mood in text box.  
   
-************ 5. click add and then save the new mood related to current account to elasticSearch.
+************ 5. click add and then save the new mood related to the current account to elasticSearch.
   
 Exceptions:  1. No Internet  
   
@@ -56,6 +60,8 @@ Exceptions:  1. No Internet
   
 ## UC03  
 Use Case Name: View/Edit a Mood  
+  
+Primary Actor: User  
   
 Goal:  To View, edit a Mood and save changes to elasticSearch.
   
@@ -83,6 +89,8 @@ Exceptions:
 ## UC05  
 Use Case Name: Filter my Moods  
   
+Primary Actor: User  
+  
 Goal: Get a filtered result list of moods  
   
 Trigger: Click the 'show result' button in Filter activity.  
@@ -106,6 +114,8 @@ Exceptions:
 ## UC06  
 Use Case Name: View friends' Moods  
   
+Primary Actor: User  
+  
 Goal: To view a list of friends with their current mood.   
   
 Trigger: Clicks a 'Friends' button  
@@ -128,6 +138,8 @@ Exceptions:
   
 ## UC07  
 Use Case Name: Add a friend by name searching.
+  
+Primary Actor: User  
   
 Goal: To send a friend request to that friend.  
   
@@ -165,6 +177,8 @@ Exceptions:  1. No Internet
 ## UC08  
 Use Case Name: View Moods in map 
   
+Primary Actor: User  
+  
 Goal:  To show other users in map who are close to current user's location and their current mood.  
   
 Trigger:  Click the map button  
@@ -179,7 +193,7 @@ Basic Flow:  1. (User create a new account)
   
 ************ 3. Click map button  
   
-************ 4. Send a request to elasticSearch with current location.  
+************ 4. Send a request to elasticSearch with the current location.  
   
 ************ 5. Get the result from elasticSearch.  
   
@@ -190,6 +204,8 @@ Exceptions:
 ## UC09  
 Use Case Name: Delete a mood  
   
+Primary Actor: User  
+  
 Goal: Delete a mood  
   
 Trigger: Click the delete button in View/Edit activity or hold click for the mood.  
@@ -198,7 +214,7 @@ Precondition:  There is at least one mood in current account's mood list.
   
 Postcondition:  A mood is removed from this account on elasticSearch.  
   
-Basic Flow:  
+Basic Flow:   
   
 Exceptions:  
   
