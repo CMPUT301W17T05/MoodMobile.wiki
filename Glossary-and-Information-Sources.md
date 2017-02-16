@@ -2,6 +2,47 @@ This is the page that will contain a list of useful information and links to the
 
 # Glossary #
 ## Terminology ##
+Emotional State: The State of a person's emotions[1]. Contained within a mood.
+Trigger: A response to a person, situation, event, dialogue, reading, film, or other content providing entity, that provokes a strong emotional reaction[2].
+Post: uploading a Mood to the server.
+User: An end user is any individual who runs an application program[5].
+Role:the purpose or influence of someone or something in a particular situation[4].
+Goal:
+Mood: A state or quality of feeling at a particular time[3].
+History: a list of previous moods the the user and those they follow. May be sorted or filtered in various ways.
+Social Situation: provides context on how many people are present during an emotional event. May optionally be included in a Mood.
+Emoticon: group of keyboard characters that are used to represent a facial expression[8]. Also see Emoji.
+Emoji: Any of various small images, symbols, or icons used in electronic communication[8]. Also see Emoticon.
+Colour: the colour of a mood that is directly controlled by the emotional state chosen.
+View: The layout of information that a user is given permission to see.
+Mood Event
+Reason: Extra information regarding a Mood.
+Explanation: A piece of text. May optionally be included in a Mood.
+Photograph: An image. May optionally be included in a Mood.
+System Administrator: a user who can analyse,control and manipulate information on the server.
+Participant: a user who is only able to access the information of themselves and those they follow.
+Username: a unique sequence of characters used to identify a user and allow access to a computer system, computer network, or online account[3].
+Follow: Choosing to see everything that person posts on the website[6].
+Share: Granting permission for another user to follow you.
+Geolocation: the capability to detect and record where you and other people are located[5]. May optionally be included in a Mood.
+Map: graphical depiction about where Moods have been posted.
+Online: The state of being able to connect to the server.
+Offline: The state of being unable to connect to the server.
+Synchronize: Process of precisely coordinating or matching two or more activities, devices, or processes in time[7]
+Profile: The collective information about a user. Contains things such as username.
+Needs: A statement that describes a user's role and how to improve their emotional state.
+Story: the history of moods and needs of a single user and or group.
+Group: a collection of users with some attribute in common.
+Emotional event: some event that caused the change in emotional state and/or needs leading to a new need or mood.
+### Terminology Sources ###
+[1]thefreedictionary.com
+[2]bethechangeconsulting.com
+[3]Dictionary.com
+[4]macmillandictionary.com
+[5]webopedia.org
+[6]dictionary.cambridge.org
+[7]businessdictionary.com
+[8]merriam-webster.com
 
 ## Licence ##
 
