@@ -83,11 +83,53 @@ Basic Flow:  1. (User create a new account)
   
 Exceptions:  
   
-## UC04  
+## UC04.01  
 Use Case Name: Login  
   
-## UC0  
+Primary Actor: User  
+  
+Goal: To login an account  
+   
+Trigger:  Click login button  
+  
+Precondition: The account to log in is already created    
+  
+Postcondition:  Logged into the account according to the username
+  
+Basic Flow:  1. Type the Username  
+  
+************ 2. Click login button  
+  
+Exception:  
+  
+
+## UC04.02  
 Use Case Name: Create an account  
+  
+Primary Actor: User  
+  
+Goal: To create a new account  
+   
+Trigger:  Click 'Create' button  
+  
+Precondition: Typed username is not already existing in elasticSearch   
+  
+Postcondition: Save a new user in elasticSearch    
+  
+Basic Flow:  1. Click 'create an account' in login Activity  
+  
+************ 2. Type the Username  
+  
+************ 3. Click 'Create' button  
+  
+************ 4. Check Validation from elasticSearch  
+  
+************ 5. Save the new username in elasticSearch  
+  
+************ 6. Return login Activity  
+  
+Exceptions:  
+  
   
   
 ## UC05  
@@ -115,7 +157,7 @@ Basic Flow:  1. (User create a new account)
 Exceptions:  
   
   
-## UC06  
+## UC06.01  
 Use Case Name: View friends' Moods  
   
 Primary Actor: User  
@@ -138,7 +180,8 @@ Basic Flow:  1. (User create a new account)
   
 Exceptions:  
    
-  
+## UC06.02   
+Use Case Name: Filter friend's mood   
   
 ## UC07  
 Use Case Name: Add a friend by name searching.
@@ -178,7 +221,7 @@ Exceptions:  1. No Internet
 ************ 3. requested friend already in current account's friend list  
   
   
-## UC08  
+## UC08.01  
 Use Case Name: View Moods in map 
   
 Primary Actor: User  
@@ -205,7 +248,13 @@ Basic Flow:  1. (User create a new account)
       
 Exceptions:  
   
-## UC09  
+********## UC08.02  ********
+********Use Case Name: Change mode of map view  ********
+  
+********## UC08.03  ********
+********Use Case Name: Send friend request friend in map view  ********
+  
+## UC09   
 Use Case Name: Delete a mood  
   
 Primary Actor: User  
@@ -223,15 +272,12 @@ Basic Flow:
 Exceptions:  
   
 ***
+   
+  
+## UC10  
+Use Case Name: Grant permission  
+     
+   
+ 
+    
 
-***
-
-***
-
-***
-
-*** 
-filter friend's mood  
-grant permission  
-send friend request friend in map view  
-change mode of map view  
