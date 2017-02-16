@@ -1,3 +1,4 @@
+# Release Plan #
 **Phase 1 (Estimated completion date: March 1, 2017)**
 * Allow users to create a profile/login with a unique username.
     * Prevent new users from choosing a username that another user has.
@@ -6,19 +7,19 @@
 
 * Users can add a mood event with a required mood, optional trigger, optional social situation, and optional message.
     * Moods should contain at least the following:
-        1. Anger
-        2. Confusion
-        3. Disgust
-        4. Fear
-        5. Happiness
-        6. Sadness
-        7. Shame
-        8. Surprise
+        + Anger
+        + Confusion
+        + Disgust
+        + Fear
+        + Happiness
+        + Sadness
+        + Shame
+        + Surprise
     * Social situation should contain the following options:
-        1. Alone
-        2. With one other person
-        3. With multiple people
-        4. With a crowd
+        + Alone
+        + With one other person
+        + With multiple people
+        + With a crowd
     * All messages in the mood events must be concise (20 or fewer characters).
     * The date and time will be attached to all mood events when they are posted.
 
