@@ -55,5 +55,5 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ## References ##
 Our app is similar to other social media apps such as: Facebook, Twitter(Twitter, Inc.) and Instagram. Another similar app is Whisper(WhisperText LLC).  
-Direct competitors are apps such as: Mood(Boreal Business), Mood(Osprey), MoodSwing(Moodswing Media), MoodUP(rwmthings) and Feelic(Masarat App).  
+Direct competitors are apps such as: Mood(Boreal Business), Mood(Osprey), MoodSwing(Moodswing Media), MoodUP(rwmthings) Most:Mood(Groupao Industries) and Feelic(Masarat App).  
 Many of the features present in our app are similar to features found in the apps listed above.  
