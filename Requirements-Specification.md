@@ -83,8 +83,12 @@ Basic Flow:  1. (User create a new account)
   
 Exceptions:  
   
+## UC04  
+Use Case Name: Login  
   
- 
+## UC0  
+Use Case Name: Create an account  
+  
   
 ## UC05  
 Use Case Name: Filter my Moods  
@@ -226,4 +230,8 @@ Exceptions:
 
 ***
 
-***
+*** 
+filter friend's mood  
+grant permission  
+send friend request friend in map view  
+change mode of map view  
