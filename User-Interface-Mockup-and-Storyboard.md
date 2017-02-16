@@ -1,7 +1,7 @@
 ##This will guide you through the UI of MoMo.
 ### LogIn page
 
-|pic of the LogIn page|   |pic of create account page|
+![](https://github.com/CMPUT301W17T05/MoodMobile/blob/master/screenshots/login.png)   ![](https://github.com/CMPUT301W17T05/MoodMobile/blob/master/screenshots/Create%20Account.png)
 
 
 The LogIn page ask the users to input their username to login, users have to know the username and have the exact specific device to get in (as when the username was first created). If you don't have an account yet, you can tap 
@@ -21,7 +21,7 @@ The main page contains a list of personal Mood history, which allows users to cl
 
 ### Add a New Mood
 
-|pic of add new page|
+![](https://github.com/CMPUT301W17T05/MoodMobile/blob/master/screenshots/Add%20Mood.png)
 
 
 This page allows users to input the details of a new Mood event, including the emotional state (required), the social situation (optional), A text and/or a picture of Reason Why (optional), and the location (optional). By tapping the "publish" button, the Moods will be posted and visible by the followers, back to main page. 
