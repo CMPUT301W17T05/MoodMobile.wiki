@@ -21,7 +21,7 @@ Basic Flow:  1. (User create a new account)
   
 ************ 4. User views the current profile setting and be able to change it  
   
-************ 5. Click the save button to save changes to the online database.
+************ 5. Click the save button to save the changes to elasticSearch.
 
     
 Exceptions:  
@@ -33,7 +33,7 @@ Exceptions:
 ## UC02  
 Use Case Name: Add a new Mood  
   
-Goal: To add a new mood into the online database.  
+Goal: To add a new mood related to current account into elasticSearch.  
   
 Trigger:  User clicks add—new mood button in the main activity.  
   
@@ -49,7 +49,7 @@ Basic Flow:  1. (User create a new account)
   
 ************ 4. set the current mood in text box.  
   
-************ 5. click add and then save the new mood to the online database.
+************ 5. click add and then save the new mood related to current account to elasticSearch.
   
 Exceptions:  1. No Internet  
   
@@ -59,13 +59,13 @@ Exceptions:  1. No Internet
 ## UC03  
 Use Case Name: View/Edit a Mood  
   
-Goal:  To View, edit or delete a Mood from the online database.
+Goal:  To View, edit a Mood and save changes to elasticSearch.
   
 Trigger:  Click the mood in the list and transfer to View/Edit activity.
   
 Precondition:  There is at least one mood in that list.
   
-Postcondition:  One mood has been updated and synced to the online database.
+Postcondition:  One mood has been updated and synced to elasticSearch.
   
 Basic Flow:  1. (User create a new account)   
   
@@ -75,7 +75,7 @@ Basic Flow:  1. (User create a new account)
   
 ************ 4. Show current mood and be able to change it.  
   
-************ 5. click save button and update the mood to the online database.   
+************ 5. click save button and update the mood to elasticSearch.   
   
 Exceptions:  
   
@@ -129,33 +129,76 @@ Exceptions:
   
   
 ## UC07  
-Use Case Name: Add a friend  
-Goal:  
-Trigger:  
-Precondition:  
-Postcondition:  
-Basic Flow:  
+Use Case Name: Add a friend by name searching.
   
-Exceptions:  
+Goal: To send a friend request to that friend.  
+  
+Trigger: Click the add button in adding friend activity.  
+  
+Precondition: The friend is an existing account.  
+  
+Postcondition: Sent a friend request to the friend.    
+  
+Basic Flow:  1. (User create a new account)   
+  
+************ 2. (User login)  
+  
+************ 3. Click the 'add Friend' button.  
+  
+************ 4. User types the name of the account  
+  
+************ 5. Click add button.  
+  
+************ 6. Send the name and do the search from elasticSearch  
+  
+************ 7. Get the result from elasticSearch  
+  
+************ 8. Check the result  
+  
+************ 9. Send the friend request if it pass the check  
+  
+Exceptions:  1. No Internet  
+  
+************ 2. invalid account Name  
+  
+************ 3. requested friend already in current account's friend list  
+  
   
 ## UC08  
-Use Case Name: View Moods in map  
-Goal:  
-Trigger:  
-Precondition:  
-Postcondition:  
-Basic Flow:  
+Use Case Name: View Moods in map 
   
+Goal:  To show other users in map who are close to current user's location and their current mood.  
+  
+Trigger:  Click the map button  
+  
+Precondition: The phone location setting is on and the application is allowed to get current location from the system.  
+  
+Postcondition:  Show a map with the user as the center. The nearby accounts and their current mood are pinged on the map.
+  
+Basic Flow:  1. (User create a new account)   
+  
+************ 2. (User login)  
+  
+************ 3. Click map button  
+  
+************ 4. Send a request to elasticSearch with current location.  
+  
+************ 5. Get the result from elasticSearch.  
+  
+************ 6. Show a map with the user as the center. The nearby accounts and their current mood are pinged on the map.  
+      
 Exceptions:  
   
 ## UC09  
 Use Case Name: Delete a mood  
+  
 Goal: Delete a mood  
+  
 Trigger: Click the delete button in View/Edit activity or hold click for the mood.  
   
-Precondition:  
+Precondition:  There is at least one mood in current account's mood list.  
   
-Postcondition:  
+Postcondition:  A mood is removed from this account on elasticSearch.  
   
 Basic Flow:  
   
