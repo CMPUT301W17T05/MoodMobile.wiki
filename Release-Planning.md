@@ -59,4 +59,3 @@
 * Allow users to add an optional profile picture.
 * Allow users to unfollow any user they are currently following.
 * Allow user to select a picture from their gallery, or take a photo when attaching photos to posts.
-* Create a logo for the application.
