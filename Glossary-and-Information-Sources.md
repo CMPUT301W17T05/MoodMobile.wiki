@@ -21,7 +21,8 @@
 - **Participant**: A person who takes part[11] in sharing[3] moods and or needs. Users who are not System Administrators.
 - **Username**: A unique sequence of characters used to identify a user and allow access to a computer system, computer network, or online account[3]. Required in order to access the system.
 - **Follow**: Choosing to see everything that another user posts on the app[6]. Requires permission for said user.
-- **Share**: To make accessible to other users on a network[1]. Granting permission for another user to follow you.
+- **Share**: To make accessible to other users on a network[1].
+- **Friend**: A person associated with another as a contact on a social-media website[3]. Another user whose Moods can be viewed by you and who can see your Moods. 
 - **Geolocation**: The capability to detect and record where you and other people are located[5]. May optionally be included in a Mood Event.
 - **Map**: A diagrammatic representation of an area[11] depicting recently posted Mood Events.
 - **Online**: Computer or device connected to a network[7].
@@ -30,6 +31,7 @@
 - **Profile**: A brief description of the characteristics of something or someone[7]. Contains attributes such as username.
 - **Needs**: A condition or situation in which something must be supplied in order for a certain condition to be maintained or a desired state to be achieved[1].
 - **Group**: A number of individuals assembled together or having some unifying relationship[8] based on some attribute.
+- **Menu**: A list shown on the display of a computer from which a user can select the operation the computer is to perform[8]. Allows quick access between different information and views.
 
 ### Terminology Sources ###
 - [1]thefreedictionary.com
