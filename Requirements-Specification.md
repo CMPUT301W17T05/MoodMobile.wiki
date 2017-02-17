@@ -485,25 +485,17 @@
   
 4. Send a request to elasticSearch with the current location.  
   
-5. Get the result from elasticSearch.  
+5. Get the result from elasticSearch.     
   
-(6. Click the top right Combobox  
+6. Show a map related to chosen mode in screen  
   
-7. Select one of the modes  
+7. Click an account shows in the map  
   
-8. Send a request to elasticSearch with the current location. 
+8. Shows a submenu right on that account  
   
-9. Get the result from elasticSearch.) 
+9. Click "Add" button in submenu  
   
-10. Show a map related to chosen mode in screen  
-  
-11. Click an account shows in the map  
-  
-12. Shows a submenu right on that account  
-  
-13. Click "Add" button in submenu  
-  
-14. Send following request to chosen account  
+10. Send following request to chosen account  
    
 **Exceptions:** 
   
