@@ -1,6 +1,6 @@
 # Use cases
 
-## UC01  
+## UC01.01  
 **Use Case Name:** Profile setting  
   
 **Primary Actor:** User  
@@ -11,26 +11,70 @@
   
 **Precondition:** User already has an account and logged in.  
   
-**Postcondition:**  The profile setting has updated.
+**Postcondition:**  The profile setting is updated.
   
-**Basic Flow:**  1. (User create a new account)   
+**Basic Flow:**  
+1. (User create a new account)   
   
-************ 2. (User login)  
+2. User login  
   
-************ 3. Click the profile picture  
+3. Click 'Edit Profile' button  
   
-************ 4. User views the current profile setting and be able to change it  
+4. User views the current profile setting and be able to change it  
   
-************ 5. Click the Save button to save the changes to elasticSearch.
-
+5. Click 'Save' button  
+  
+6. Check if the Internet is connected  
+  
+7. If the Internet is connected, then save the changes to elasticSearch.  
+  
+8. If the Internet does not exist, then toast a message 'No Internet' and remain this page.  
     
 **Exceptions:**  
 ** 1. User wiped the name without input a valid new one.  
 ** 2. No Internet.
-
+  
+## UC01.02  
+**Use Case Name:** Changeing profile picture  
+  
+**Primary Actor:** User  
+  
+**Goal:** update the profile picture  
+   
+**Trigger:**  User clicks the profile picture  
+  
+**Precondition:** N/A  
+  
+**Postcondition:**  The profile picture is updated.
+  
+**Basic Flow:**  
+1. (User create a new account)   
+  
+2. User login  
+  
+3. Click 'Edit Profile' button  
+  
+4. Click profile picture  
+  
+5. Click 'Select local file'  
+  
+6. User select a local picture  
+  
+7. Click 'Save' button  
+  
+8. Check if the Internet is connected  
+  
+9. If the Internet is connected, then save the changes to elasticSearch.  
+  
+10. If the Internet does not exist, then toast a message 'No Internet' and go back to profile setting page.  
+    
+**Exceptions:**  
+1. The selected picture is too big. Make a related toast and go back to profile setting page.  
+2. Internet Issue.  Toast a message 'No Internet' and go back to profile setting page  
+3. Selected file is not a picture. Go back to profile setting page.  
     
   
-## UC02  
+## UC02.01  
 **Use Case Name**: Add a new Mood  
   
 **Primary Actor:** User  
@@ -41,23 +85,67 @@
   
 **Precondition:**  User already logged in an account.  
   
-**Postcondition:**  A new Mood related to this account is stored online.  
+**Postcondition:**  A new Mood related to this account is stored.   
   
-**Basic Flow:**  1. (User create a new account)   
+**Basic Flow:**  
+1. (User create a new account)   
   
-************ 2. (User login)  
+2. (User login)  
   
-************ 3. Click add-new mood button  
+3. Click 'Add New Mood' button  
   
-************ 4. set the current mood in text box.  
+4. Set the current mood by selecting from a list of options.  
   
-************ 5. click add and then save the new mood related to the current account to elasticSearch.
+5. click publish  
   
-**Exceptions:**  1. No Internet  
+6. Check if the Internet exists.  
   
-************ 2. Click add without filling the text box.  
+7. Check if user select 'Attach the location'. If so, attach the location into mood.  
   
+8. If the Internet exists, then save the new mood related to the current account to elasticSearch  
   
+9. If the Internet does not exist, then save the new mood related to the current account to local and put it to toSync().
+  
+10. Return to Main page  
+  
+**Exceptions:**  
+1. Click add without selecting a mood.  
+  
+## UC02.02  
+**Use Case Name**: Add an image to new mood  
+  
+**Primary Actor:** User  
+  
+**Goal:** To add an image related to this mood.  
+  
+**Trigger:**  User clicks add—new mood button in the main activity.  
+  
+**Precondition:**  N/A  
+  
+**Postcondition:**  An image related to this mood is stored.   
+  
+**Basic Flow:**  
+1. (User create a new account)   
+  
+2. (User login)  
+  
+3. Click 'Add New Mood' button  
+  
+4. Click 'Add an image'    
+  
+5. User select an image
+  
+6. click 'Choose this'
+   
+7. Save this image to cache  
+  
+10. Return to 'Add a new mood' Activity    
+  
+**Exceptions:**  
+1. User is not able to click 'Choose this' if he/she does not select a picture  
+2. Compress the image if it's too big    
+  
+
 ## UC03  
 **Use Case Name:** View/Edit a Mood  
   
@@ -234,25 +322,61 @@ Exceptions:
   
 **Postcondition:**  Show a map with the user as the center. The nearby accounts and their current mood are pinged on the map.
   
-**Basic Flow:**  1. (User create a new account)   
+**Basic Flow:**  
+1. (User create a new account)   
   
-************ 2. (User login)  
+2. (User login)  
   
-************ 3. Click map button  
+3. Click map button  
   
-************ 4. Send a request to elasticSearch with the current location.  
+4. Send a request to elasticSearch with the current location.  
   
-************ 5. Get the result from elasticSearch.  
+5. Get the result from elasticSearch.  
   
-************ 6. Show a map with the user as the center. The nearby accounts and their current mood are pinged on the map.  
+6. Show a map with the user as the center. The nearby accounts and their current mood are pinged on the map.  
       
 **Exceptions:**  
   
-********## UC08.02  ********
-********Use Case Name: Change mode of map view  ********
+## UC08.02  
+**Use Case Name:** Change mode of map view  
   
-********## UC08.03  ********
-********Use Case Name: Send friend request friend in map view  ********
+**Primary Actor:** User  
+  
+**Goal:** Switch the mode of map view    
+  
+**Trigger:** Click the top right combo box and select one of the modes
+  
+**Precondition:** Position is switched on in Android system  
+  
+**Postcondition:**  Show certain map related to the mode user has chosen  
+  
+**Basic Flow:**   
+1.  
+2.  
+
+
+**Exceptions**  
+1.  
+2.  
+  
+ 
+## UC08.03
+**Use Case Name:** Send friend request friend in map view  
+  
+**Primary Actor:**  User  
+  
+**Goal:** Send a friend request to selected account  
+  
+**Trigger:**  Click 'Add' in submenu when user clicks a nearby account icon in the map  
+  
+**Precondition:** There is at least one nearby account icon in the map  
+  
+**Postcondition:** Send a friend request to selected account  
+  
+**Basic Flow:**   
+  
+**Exceptions:** 
+  
   
 ## UC09   
 **Use Case Name:** Delete a mood  
@@ -274,6 +398,55 @@ Exceptions:
 ***
    
   
-## UC10  
-**Use Case Name:** Grant permission  
+## UC10.01  
+**Use Case Name:** Show unreplied requests    
 
+**Primary Actor:** User  
+  
+**Goal:** Show a list of unreplied requests   
+  
+**Trigger:**   
+  
+**Precondition:**  N/A  
+  
+**Postcondition:**  Show a list of unreplied requests in screen
+  
+**Basic Flow:**   
+  
+**Exceptions:**  
+  
+  
+## UC10.02  
+**Use Case Name:** Approve following request    
+
+**Primary Actor:** User  
+  
+**Goal:** Approve following request   
+  
+**Trigger:** Click 'Approve' button  
+  
+**Precondition:**  User received at least one friend request  
+  
+**Postcondition:**  Approved account is added to user's friend list.  
+  
+**Basic Flow:**   
+  
+**Exceptions:**  
+  
+  
+## UC10.03  
+**Use Case Name:** Disapprove friend request    
+
+**Primary Actor:** User  
+  
+**Goal:** Approve friend request   
+  
+**Trigger:** Click 'Approve' button  
+  
+**Precondition:**  User received at least one friend request  
+  
+**Postcondition:**  Approved account is added to user's friend list.  
+  
+**Basic Flow:**   
+  
+**Exceptions:**  
