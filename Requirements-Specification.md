@@ -79,7 +79,7 @@
   
 **Primary Actor:** User  
   
-**Goal:** To add a new mood related to current account into elasticSearch.  
+**Goal:** To add a new mood related to current account and save changes.  
   
 **Trigger:**  User clicks add—new mood button in the main activity.  
   
@@ -151,25 +151,34 @@
   
 **Primary Actor:** User  
   
-**Goal:**  To View, edit a Mood and save changes to elasticSearch.
+**Goal:**  To View, edit a Mood and save changes.
   
-**Trigger:**  Click the mood in the list and transfer to View/Edit activity.
+**Trigger:**  Click the mood in the list and transfer to View/Edit mood activity.
   
 **Precondition:**  There is at least one mood in that list.
   
-**Postcondition:**  One mood has been updated and synced to elasticSearch.
+**Postcondition:**  One mood is updated and synced to elasticSearch when Internet exists.
   
-Basic Flow:  1. (User create a new account)   
+**Basic Flow:**  
+1. (User create a new account)   
   
-************ 2. (User login)  
+2. (User login)  
   
-************ 3. Click the mood which needs to be updated.  
+3. Click the mood which needs to be updated.  
   
-************ 4. Show current mood and be able to change it.  
+4. Show current mood and be able to change it.  
+
+5. User update the detail of the mood  
   
-************ 5. click save button and update the mood to elasticSearch.   
+5. click save button.  
   
-Exceptions:  
+6. If the Internet exists, then save the updated mood related to the current account to elasticSearch  
+  
+7. If the Internet does not exist, then save the updated mood related to the current account to cache and put it to toSync().  
+  
+**Exceptions:**  
+1. Not able to click, when no mood in moodlist  
+    
   
 ## UC04.01  
 **Use Case Name:** Login  
@@ -184,12 +193,19 @@ Exceptions:
   
 **Postcondition:**  Logged into the account according to the username
   
-**Basic Flow:**  1. Type the Username  
+**Basic Flow:**  
+1. Type the Username  
   
-************ 2. Click login button  
+2. Click login button  
+  
+3. Check if login successful  
+  
+4. If successful, bring user to main page. If not, pop a message and remain in Login page. 
   
 **Exception:**  
+1. Pop a message when the account to log in is not created   
   
+ 
 
 ## UC04.02  
 **Use Case Name:** Create an account  
@@ -204,19 +220,24 @@ Exceptions:
   
 **Postcondition:** Save a new user in elasticSearch    
   
-**Basic Flow:**  1. Click 'create an account' in login Activity  
+**Basic Flow:**  
+1. Click 'create an account' in login Activity  
   
-************ 2. Type the Username  
+2. Type the Username  
   
-************ 3. Click 'Create' button  
+3. Click 'Create' button  
   
-************ 4. Check Validation from elasticSearch  
+4. Check Validation from elasticSearch  
   
-************ 5. Save the new username in elasticSearch  
+5. If valid, save the new username to elasticSearch. If not, pop "Account name exists" and remain in this page.  
   
-************ 6. Return login Activity  
+6. Return login Activity  
   
 **Exceptions:**  
+1. Pop 'Account name exists' when account is already exist in elasticSearch  
+  
+2. Internet Issue  
+  
   
   
   
@@ -227,22 +248,28 @@ Exceptions:
   
 **Goal:** Get a filtered result list of moods  
   
-**Trigger:** Click the 'show result' button in Filter activity.  
+**Trigger:** Make a selection in the combo box and type the word if needed in Filter activity.  
   
 **Precondition:** N/A  
   
 **Postcondition:** There is a result list showed on the screen.  
   
-**Basic Flow:**  1. (User create a new account)   
+**Basic Flow:**  
+1. (User create a new account)   
   
-************ 2. (User login)  
+2. User login  
   
-************ 3. Click the filter combo box, then click the filter type.  
+3. Click the filter combo box, then
   
-************ 4. Show the filtered mood list  
+4. Click the filter type.  
+  
+5. Set filter's word  
+  
+4. Show the filtered mood list  
   
   
 **Exceptions:**  
+1. Filter's word is too long.
   
   
 ## UC06.01  
@@ -450,3 +477,5 @@ Exceptions:
 **Basic Flow:**   
   
 **Exceptions:**  
+
+tosync
