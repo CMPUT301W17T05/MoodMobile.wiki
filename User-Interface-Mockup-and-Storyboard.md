@@ -2,6 +2,8 @@
 ### LogIn page
 
 ![](https://github.com/CMPUT301W17T05/MoodMobile/blob/master/screenshots/login.png)   
+
+
 ![](https://github.com/CMPUT301W17T05/MoodMobile/blob/master/screenshots/Create%20Account.png)
 
 The LogIn page ask the users to input their username to login, users have to know the username and have the exact specific device to get in (as when the username was first created). If you don't have an account yet, you can tap 
@@ -12,12 +14,27 @@ the "Create an Account" button to take you to the page where you can create an a
 ### Main page
 
 
-The main page contains a list of personal Mood history, which allows users to click on a Mood to view/edit and long click to delete. Users are allowed to filter their Mood events by checking one or more of the filter conditions: -in recent week, -by type, -with word, then the list of Moods events will be updated to the filtered Moods. Users are allowed to add a new mood by tapping the [Add a New Mood](#add-a-new-mood) button. On the bottom there is a menu bar which allows users to access the[Following List](#following-list) page and the [Map View](#map-view).
+![](https://github.com/CMPUT301W17T05/MoodMobile/blob/master/screenshots/main_screen.png)  
+
+
+The main page contains a list of personal Mood history, which allows users to click on a Mood to view/edit and long click to delete. Users are allowed to filter their Mood events by checking one or more of the filter conditions: -in recent week, -by type, -with word, then the list of Moods events will be updated to the filtered Moods. Users are allowed to add a new mood by tapping the [Add a New Mood](#add-a-new-mood) button. Users can view/edit their [profile](#user-profile) by tapping the "Edit Profile" button. On the bottom there is a menu bar which allows users to access the[Following List](#following-list) page and the [Map View](#map-view).
 
 ***
 
 
+### User Profile
+
+
+![](https://github.com/CMPUT301W17T05/MoodMobile/blob/master/screenshots/user_profile.png)
+
+
+This page allows user to edit/view their profile, change the profile photo and personal information. Click on the "save" button will save all the changes and return to the main page.
+***
+
 ### Add a New Mood
+
+
+![](https://github.com/CMPUT301W17T05/MoodMobile/blob/master/screenshots/Add%20Mood.png)
 
 
 
@@ -30,6 +47,11 @@ This page allows users to input the details of a new Mood event, including the e
 ### Following List
 
 
+![](https://github.com/CMPUT301W17T05/MoodMobile/blob/master/screenshots/following_list.png)
+
+
+![](https://github.com/CMPUT301W17T05/MoodMobile/blob/master/screenshots/add_friend.png)
+
 
 This page contains a list of the most recent mood events of the participants you are granted to follow. Users are allowed to filter the following Mood list by checking one or more of the filter conditions: -in recent week, -by * type, -with word, then the list of Moods events will be updated to the filtered Moods. Users are allowed to search another user by username and send a request to ask to follow their most recent mood event by tapping "Add a New Friend" button. The menu bar allows users to access the[Main page](#main-page) and the [Map View](#map-view).
 
@@ -38,6 +60,9 @@ This page contains a list of the most recent mood events of the participants you
 
 
 ### Map View
+
+
+![](https://github.com/CMPUT301W17T05/MoodMobile/blob/master/screenshots/map_view.png)
 
 
 
@@ -52,5 +77,4 @@ This page allows users to see a map of the mood events that have locations(showi
 
 The menu bar allows users to access the[Main page](#main-page) and the [Following List](#following-list) page.
 
-![](https://github.com/CMPUT301W17T05/MoodMobile/blob/master/screenshots/user_profile.png)
 
