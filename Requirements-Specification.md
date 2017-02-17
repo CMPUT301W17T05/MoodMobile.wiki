@@ -14,6 +14,7 @@
 **Postcondition:**  The profile setting is updated.
   
 **Basic Flow:**  
+  
 1. (User create a new account)   
   
 2. User login  
@@ -48,6 +49,7 @@
 **Postcondition:**  The profile picture is updated.
   
 **Basic Flow:**  
+  
 1. (User create a new account)   
   
 2. User login  
@@ -88,6 +90,7 @@
 **Postcondition:**  A new Mood related to this account is stored.   
   
 **Basic Flow:**  
+  
 1. (User create a new account)   
   
 2. (User login)  
@@ -125,6 +128,7 @@
 **Postcondition:**  An image related to this mood is stored.   
   
 **Basic Flow:**  
+  
 1. (User create a new account)   
   
 2. (User login)  
@@ -160,6 +164,7 @@
 **Postcondition:**  One mood is updated and synced to elasticSearch when Internet exists.
   
 **Basic Flow:**  
+  
 1. (User create a new account)   
   
 2. (User login)  
@@ -194,6 +199,7 @@
 **Postcondition:**  Logged into the account according to the username
   
 **Basic Flow:**  
+  
 1. Type the Username  
   
 2. Click login button  
@@ -203,6 +209,7 @@
 4. If successful, bring the user to main page. If not, pop a message and remain in the Login page. 
   
 **Exception:**  
+  
 1. Pop a message when the account to log in is not created   
   
  
@@ -221,6 +228,7 @@
 **Postcondition:** Save a new user in elasticSearch    
   
 **Basic Flow:**  
+  
 1. Click 'create an account' in login Activity  
   
 2. Type the Username  
@@ -234,6 +242,7 @@
 6. Return login Activity  
   
 **Exceptions:**  
+  
 1. Pop 'Account name exists' when account already exists in elasticSearch  
   
 2. Internet Issue  
@@ -255,6 +264,7 @@
 **Postcondition:** There is a result list showed on the screen.  
   
 **Basic Flow:**  
+  
 1. (User create a new account)   
   
 2. User login  
@@ -286,6 +296,7 @@
 **Postcondition:**  Show a list of following accounts with their current mood.  
   
 **Basic Flow:**  
+  
 1. (User create a new account)   
   
 2. (User login)  
@@ -311,6 +322,7 @@
 **Postcondition:** User can see the certain type of following accounts with current mood he/she wants to see.  
   
 **Basic Flow:**  
+  
 1. (User create a new account)   
   
 2. (User login)  
@@ -327,6 +339,10 @@
   
 8. Show following accounts with their current mood in the list which fits the filter.  
   
+**Exception:**  
+  
+
+  
 
 ## UC07  
 **Use Case Name:** Follow an account by name searching.
@@ -341,7 +357,8 @@
   
 **Postcondition:** Sent a following request to the input account.    
   
-**Basic Flow:**  
+**Basic Flow:** 
+   
 1. (User create a new account)   
   
 2. (User login)  
@@ -363,6 +380,7 @@
 10. Back to 'Add friend' Activity  
   
 **Exceptions:**  
+  
 1. No Internet  
   
 2. invalid account Name  
@@ -384,6 +402,7 @@
 **Postcondition:**  Show a map with the user as the center. The nearby accounts and their current mood are pinged on the map.
   
 **Basic Flow:**  
+  
 1. (User create a new account)   
   
 2. (User login)  
@@ -397,6 +416,7 @@
 6. Show a map with the user as the center. The nearby accounts and their current mood are pinged on the map.  
       
 **Exceptions:**  
+  
 1. Ask for permission if Android is not giving the app position.  
 2. Ask for switching on if Android position function is switched off.  
   
@@ -414,6 +434,7 @@
 **Postcondition:**  Show certain map related to the mode user has chosen  
   
 **Basic Flow:**   
+  
 1. (User create a new account)   
   
 2. (User login)  
@@ -436,6 +457,7 @@
 
 
 **Exceptions**  
+  
 1. Ask for permission if Android is not giving the app position.  
 2. Ask for switching on if Android position function is switched off.   
   
