@@ -90,3 +90,7 @@ This page allows users to see a map of the mood events that have locations(showi
 The menu bar allows users to access the[Main page](#main-page) and the [Following List](#following-list) page.
 
 
+##Storyboard
+
+
+[Storyboard](https://github.com/CMPUT301W17T05/MoodMobile/blob/master/screenshots/storyboard.pdf "Project Presentation PDF")
