@@ -1,19 +1,19 @@
 # Use cases
 
 ## UC01  
-Use Case Name: Profile setting  
+**Use Case Name:** Profile setting  
   
-Primary Actor: User  
+**Primary Actor:** User  
   
-Goal: Be able to set details about an account's profile  
+**Goal:** Be able to set details about an account's profile  
    
-Trigger:  User clicks the profile picture  
+**Trigger:**  User clicks the profile picture  
   
-Precondition: User already has an account and logged in.  
+**Precondition:** User already has an account and logged in.  
   
-Postcondition:  The profile setting has updated.
+**Postcondition:**  The profile setting has updated.
   
-Basic Flow:  1. (User create a new account)   
+**Basic Flow:**  1. (User create a new account)   
   
 ************ 2. (User login)  
   
@@ -24,26 +24,26 @@ Basic Flow:  1. (User create a new account)
 ************ 5. Click the Save button to save the changes to elasticSearch.
 
     
-Exceptions:  
+**Exceptions:**  
 ** 1. User wiped the name without input a valid new one.  
 ** 2. No Internet.
 
     
   
 ## UC02  
-Use Case Name: Add a new Mood  
+**Use Case Name**: Add a new Mood  
   
-Primary Actor: User  
+**Primary Actor:** User  
   
-Goal: To add a new mood related to current account into elasticSearch.  
+**Goal:** To add a new mood related to current account into elasticSearch.  
   
-Trigger:  User clicks add—new mood button in the main activity.  
+**Trigger:**  User clicks add—new mood button in the main activity.  
   
-Precondition:  User already logged in an account.  
+**Precondition:**  User already logged in an account.  
   
-Postcondition:  A new Mood related to this account is stored online.  
+**Postcondition:**  A new Mood related to this account is stored online.  
   
-Basic Flow:  1. (User create a new account)   
+**Basic Flow:**  1. (User create a new account)   
   
 ************ 2. (User login)  
   
@@ -53,23 +53,23 @@ Basic Flow:  1. (User create a new account)
   
 ************ 5. click add and then save the new mood related to the current account to elasticSearch.
   
-Exceptions:  1. No Internet  
+**Exceptions:**  1. No Internet  
   
 ************ 2. Click add without filling the text box.  
   
   
 ## UC03  
-Use Case Name: View/Edit a Mood  
+**Use Case Name:** View/Edit a Mood  
   
-Primary Actor: User  
+**Primary Actor:** User  
   
-Goal:  To View, edit a Mood and save changes to elasticSearch.
+**Goal:**  To View, edit a Mood and save changes to elasticSearch.
   
-Trigger:  Click the mood in the list and transfer to View/Edit activity.
+**Trigger:**  Click the mood in the list and transfer to View/Edit activity.
   
-Precondition:  There is at least one mood in that list.
+**Precondition:**  There is at least one mood in that list.
   
-Postcondition:  One mood has been updated and synced to elasticSearch.
+**Postcondition:**  One mood has been updated and synced to elasticSearch.
   
 Basic Flow:  1. (User create a new account)   
   
@@ -84,39 +84,39 @@ Basic Flow:  1. (User create a new account)
 Exceptions:  
   
 ## UC04.01  
-Use Case Name: Login  
+**Use Case Name:** Login  
   
-Primary Actor: User  
+**Primary Actor:** User  
   
-Goal: To login an account  
+**Goal:** To login an account  
    
-Trigger:  Click login button  
+**Trigger:**  Click login button  
   
-Precondition: The account to log in is already created    
+**Precondition:** The account to log in is already created    
   
-Postcondition:  Logged into the account according to the username
+**Postcondition:**  Logged into the account according to the username
   
-Basic Flow:  1. Type the Username  
+**Basic Flow:**  1. Type the Username  
   
 ************ 2. Click login button  
   
-Exception:  
+**Exception:**  
   
 
 ## UC04.02  
-Use Case Name: Create an account  
+**Use Case Name:** Create an account  
   
-Primary Actor: User  
+**Primary Actor:** User  
   
-Goal: To create a new account  
+**Goal:** To create a new account  
    
-Trigger:  Click 'Create' button  
+**Trigger:**  Click 'Create' button  
   
-Precondition: Typed username is not already existing in elasticSearch   
+**Precondition:** Typed username is not already existing in elasticSearch   
   
-Postcondition: Save a new user in elasticSearch    
+**Postcondition:** Save a new user in elasticSearch    
   
-Basic Flow:  1. Click 'create an account' in login Activity  
+**Basic Flow:**  1. Click 'create an account' in login Activity  
   
 ************ 2. Type the Username  
   
@@ -128,24 +128,24 @@ Basic Flow:  1. Click 'create an account' in login Activity
   
 ************ 6. Return login Activity  
   
-Exceptions:  
+**Exceptions:**  
   
   
   
 ## UC05  
-Use Case Name: Filter my Moods  
+**Use Case Name:** Filter my Moods  
   
-Primary Actor: User  
+**Primary Actor:** User  
   
-Goal: Get a filtered result list of moods  
+**Goal:** Get a filtered result list of moods  
   
-Trigger: Click the 'show result' button in Filter activity.  
+**Trigger:** Click the 'show result' button in Filter activity.  
   
-Precondition: N/A  
+**Precondition:** N/A  
   
-Postcondition: There is a result list showed on the screen.  
+**Postcondition:** There is a result list showed on the screen.  
   
-Basic Flow:  1. (User create a new account)   
+**Basic Flow:**  1. (User create a new account)   
   
 ************ 2. (User login)  
   
@@ -154,23 +154,23 @@ Basic Flow:  1. (User create a new account)
 ************ 4. Show the filtered mood list  
   
   
-Exceptions:  
+**Exceptions:**  
   
   
 ## UC06.01  
-Use Case Name: View friends' Moods  
+**Use Case Name:** View friends' Moods  
   
-Primary Actor: User  
+**Primary Actor:** User  
   
-Goal: To view a list of friends with their current mood.   
+**Goal:** To view a list of friends with their current mood.   
   
-Trigger: Clicks a 'Friends' button  
+**Trigger:** Clicks a 'Friends' button  
   
-Precondition:  N/A  
+**Precondition:**  N/A  
   
-Postcondition:  Pull out the list of friends with their current mood from the side of the screen.  
+**Postcondition:**  Pull out the list of friends with their current mood from the side of the screen.  
   
-Basic Flow:  1. (User create a new account)   
+**Basic Flow:**  1. (User create a new account)   
   
 ************ 2. (User login)  
   
@@ -178,25 +178,25 @@ Basic Flow:  1. (User create a new account)
   
 ************ 4. Pull out the friend list with their current mood from the side of the screen.  
   
-Exceptions:  
+**Exceptions:**  
    
 ## UC06.02   
-Use Case Name: Filter friend's mood   
+**Use Case Name:** Filter friend's mood   
   
 ## UC07  
-Use Case Name: Add a friend by name searching.
+**Use Case Name:** Add a friend by name searching.
   
-Primary Actor: User  
+**Primary Actor:** User  
   
-Goal: To send a friend request to that friend.  
+**Goal:** To send a friend request to that friend.  
   
-Trigger: Click the add button in adding friend activity.  
+**Trigger:** Click the add button in adding friend activity.  
   
-Precondition: The friend is an existing account.  
+**Precondition:** The friend is an existing account.  
   
-Postcondition: Sent a friend request to the friend.    
+**Postcondition:** Sent a friend request to the friend.    
   
-Basic Flow:  1. (User create a new account)   
+**Basic Flow:**  1. (User create a new account)   
   
 ************ 2. (User login)  
   
@@ -214,7 +214,7 @@ Basic Flow:  1. (User create a new account)
   
 ************ 9. Send the friend request if it pass the check  
   
-Exceptions:  1. No Internet  
+**Exceptions:**  1. No Internet  
   
 ************ 2. invalid account Name  
   
@@ -222,19 +222,19 @@ Exceptions:  1. No Internet
   
   
 ## UC08.01  
-Use Case Name: View Moods in map 
+**Use Case Name:** View Moods in map 
   
-Primary Actor: User  
+**Primary Actor:** User  
   
-Goal:  To show other users in map who are close to current user's location and their current mood.  
+**Goal:**  To show other users in map who are close to current user's location and their current mood.  
   
-Trigger:  Click the map button  
+**Trigger:**  Click the map button  
   
-Precondition: The phone location setting is on and the application is allowed to get current location from the system.  
+**Precondition:** The phone location setting is on and the application is allowed to get current location from the system.  
   
-Postcondition:  Show a map with the user as the center. The nearby accounts and their current mood are pinged on the map.
+**Postcondition:**  Show a map with the user as the center. The nearby accounts and their current mood are pinged on the map.
   
-Basic Flow:  1. (User create a new account)   
+**Basic Flow:**  1. (User create a new account)   
   
 ************ 2. (User login)  
   
@@ -246,7 +246,7 @@ Basic Flow:  1. (User create a new account)
   
 ************ 6. Show a map with the user as the center. The nearby accounts and their current mood are pinged on the map.  
       
-Exceptions:  
+**Exceptions:**  
   
 ********## UC08.02  ********
 ********Use Case Name: Change mode of map view  ********
@@ -255,29 +255,25 @@ Exceptions:
 ********Use Case Name: Send friend request friend in map view  ********
   
 ## UC09   
-Use Case Name: Delete a mood  
+**Use Case Name:** Delete a mood  
   
-Primary Actor: User  
+**Primary Actor:** User  
   
-Goal: Delete a mood  
+**Goal:** Delete a mood  
   
-Trigger: Click the delete button in View/Edit activity or hold click for the mood.  
+**Trigger:** Click the delete button in View/Edit activity or hold click for the mood.  
   
-Precondition:  There is at least one mood in current account's mood list.  
+**Precondition:**  There is at least one mood in current account's mood list.  
   
-Postcondition:  A mood is removed from this account on elasticSearch.  
+**Postcondition:**  A mood is removed from this account on elasticSearch.  
   
-Basic Flow:   
+**Basic Flow:**   
   
-Exceptions:  
+**Exceptions:**  
   
 ***
    
   
 ## UC10  
-Use Case Name: Grant permission  
-     
-   
- 
-    
+**Use Case Name:** Grant permission  
 
