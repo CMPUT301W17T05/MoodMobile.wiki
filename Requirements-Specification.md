@@ -31,8 +31,8 @@
 8. If the Internet does not exist, then toast a message 'No Internet' and remain this page.  
     
 **Exceptions:**  
-** 1. User wiped the name without input a valid new one.  
-** 2. No Internet.
+1. User wiped the name without input a valid new one.  
+2. No Internet.
   
 ## UC01.02  
 **Use Case Name:** Changeing profile picture  
@@ -200,7 +200,7 @@
   
 3. Check if login successful  
   
-4. If successful, bring user to main page. If not, pop a message and remain in Login page. 
+4. If successful, bring the user to main page. If not, pop a message and remain in the Login page. 
   
 **Exception:**  
 1. Pop a message when the account to log in is not created   
@@ -234,7 +234,7 @@
 6. Return login Activity  
   
 **Exceptions:**  
-1. Pop 'Account name exists' when account is already exist in elasticSearch  
+1. Pop 'Account name exists' when account already exists in elasticSearch  
   
 2. Internet Issue  
   
@@ -273,71 +273,105 @@
   
   
 ## UC06.01  
-**Use Case Name:** View friends' Moods  
+**Use Case Name:** View following List  
   
 **Primary Actor:** User  
   
-**Goal:** To view a list of friends with their current mood.   
+**Goal:** To view a list of following accounts with their current mood.   
   
-**Trigger:** Clicks a 'Friends' button  
+**Trigger:** Clicks 'Friends' button  
   
 **Precondition:**  N/A  
   
-**Postcondition:**  Pull out the list of friends with their current mood from the side of the screen.  
+**Postcondition:**  Show a list of following accounts with their current mood.  
   
-**Basic Flow:**  1. (User create a new account)   
+**Basic Flow:**  
+1. (User create a new account)   
   
-************ 2. (User login)  
+2. (User login)  
   
-************ 3. Click the 'Friend' button.  
+3. Click the 'Friends' button.  
   
-************ 4. Pull out the friend list with their current mood from the side of the screen.  
+4. Show a list of following accounts with their current mood.  
   
 **Exceptions:**  
+1. Show an empty list if there is no following account.
    
 ## UC06.02   
-**Use Case Name:** Filter friend's mood   
-  
-## UC07  
-**Use Case Name:** Add a friend by name searching.
+**Use Case Name:** Filter following mood   
   
 **Primary Actor:** User  
   
-**Goal:** To send a friend request to that friend.  
+**Goal:** Only show certain type of following accounts with current mood in the list which fit the filter.  
   
-**Trigger:** Click the add button in adding friend activity.  
+**Trigger:** After user types anything in 'With word' text box.  
   
-**Precondition:** The friend is an existing account.  
+**Precondition:** N/A  
   
-**Postcondition:** Sent a friend request to the friend.    
+**Postcondition:** User can see the certain type of following accounts with current mood he/she wants to see.  
   
-**Basic Flow:**  1. (User create a new account)   
+**Basic Flow:**  
+1. (User create a new account)   
   
-************ 2. (User login)  
+2. (User login)  
   
-************ 3. Click the 'add Friend' button.  
+3. Click the 'Friends' button.  
   
-************ 4. User types the name of the account  
+4. Show a list of following accounts with their current mood.  
   
-************ 5. Click add button.  
+5. Click the Combobox after 'By type'  
   
-************ 6. Send the name and do the search from elasticSearch  
+6. Select a type  
   
-************ 7. Get the result from elasticSearch  
+7. Input in the Textbox after 'With Word'  
   
-************ 8. Check the result  
+8. Show following accounts with their current mood in the list which fits the filter.  
   
-************ 9. Send the friend request if it pass the check  
+
+## UC07  
+**Use Case Name:** Follow an account by name searching.
   
-**Exceptions:**  1. No Internet  
+**Primary Actor:** User  
   
-************ 2. invalid account Name  
+**Goal:** To send a following request to the input account.  
   
-************ 3. requested friend already in current account's friend list  
+**Trigger:** Click 'Send a friend request' button.  
+  
+**Precondition:** The account user wants to follow is an existing account.  
+  
+**Postcondition:** Sent a following request to the input account.    
+  
+**Basic Flow:**  
+1. (User create a new account)   
+  
+2. (User login)  
+  
+3. Click 'Add Friend' button.  
+  
+4. User types the name of the account  
+  
+5. Click 'Send a following request' button.  
+  
+6. Send the name and do the search from elasticSearch  
+  
+7. Get the result from elasticSearch  
+  
+8. Check the result  
+  
+9. Send the following request if it pass the check  
+  
+10. Back to 'Add friend' Activity  
+  
+**Exceptions:**  
+1. No Internet  
+  
+2. invalid account Name  
+  
+3. requested following account already in current account's following list  
   
   
 ## UC08.01  
-**Use Case Name:** View Moods in map 
+**Use Case Name:** View Moods in map   
   
 **Primary Actor:** User  
   
@@ -363,6 +397,8 @@
 6. Show a map with the user as the center. The nearby accounts and their current mood are pinged on the map.  
       
 **Exceptions:**  
+1. Ask for permission if Android is not giving the app position.  
+2. Ask for switching on if Android position function is switched off.  
   
 ## UC08.02  
 **Use Case Name:** Change mode of map view  
@@ -371,24 +407,41 @@
   
 **Goal:** Switch the mode of map view    
   
-**Trigger:** Click the top right combo box and select one of the modes
+**Trigger:** Click the top right Combobox and select one of the modes
   
-**Precondition:** Position is switched on in Android system  
+**Precondition:** Position is switched on in Android system and granted permission to use position in Android system   
   
 **Postcondition:**  Show certain map related to the mode user has chosen  
   
 **Basic Flow:**   
-1.  
-2.  
+1. (User create a new account)   
+  
+2. (User login)  
+  
+3. Click map button  
+  
+4. Send a request to elasticSearch with the current location.  
+  
+5. Get the result from elasticSearch.  
+  
+6. Click the top right Combobox  
+  
+7. Select one of the modes  
+  
+8. Send a request to elasticSearch with the current location. 
+  
+9. Get the result from elasticSearch. 
+  
+10. Show a map related to chosen mode in screen  
 
 
 **Exceptions**  
-1.  
-2.  
+1. Ask for permission if Android is not giving the app position.  
+2. Ask for switching on if Android position function is switched off.   
   
  
 ## UC08.03
-**Use Case Name:** Send friend request friend in map view  
+**Use Case Name:** Send following request friend in map view  
   
 **Primary Actor:**  User  
   
