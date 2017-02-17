@@ -4,7 +4,6 @@
 ![](https://github.com/CMPUT301W17T05/MoodMobile/blob/master/screenshots/login.png)   
 ![](https://github.com/CMPUT301W17T05/MoodMobile/blob/master/screenshots/Create%20Account.png)
 
-
 The LogIn page ask the users to input their username to login, users have to know the username and have the exact specific device to get in (as when the username was first created). If you don't have an account yet, you can tap 
 the "Create an Account" button to take you to the page where you can create an account.
 
@@ -31,8 +30,9 @@ This page allows users to input the details of a new Mood event, including the e
 
 
 ### Following List
+![](https://github.com/CMPUT301W17T05/MoodMobile/blob/master/screenshots/following_list.png)
+![](https://github.com/CMPUT301W17T05/MoodMobile/blob/master/screenshots/add_friend.png)
 
-|pic of following list|  |pic of Add New Friend|
 
 
 This page contains a list of the most recent mood events of the participants you are granted to follow. Users are allowed to filter the following Mood list by checking one or more of the filter conditions: -in recent week, -by * type, -with word, then the list of Moods events will be updated to the filtered Moods. Users are allowed to search another user by username and send a request to ask to follow their most recent mood event by tapping "Add a New Friend" button. The menu bar allows users to access the[Main page](#main-page) and the [Map View](#map-view).
@@ -43,7 +43,7 @@ This page contains a list of the most recent mood events of the participants you
 
 ### Map View
 
-|pic of map|
+![](https://github.com/CMPUT301W17T05/MoodMobile/blob/master/screenshots/map_view.png)
 
 
 This page allows users to see a map of the mood events that have locations(showing their emotional states), with tabs to switch modes. 
