@@ -477,27 +477,102 @@
   
 **Basic Flow:**   
   
+1. (User create a new account)   
+  
+2. (User login)  
+  
+3. Click map button  
+  
+4. Send a request to elasticSearch with the current location.  
+  
+5. Get the result from elasticSearch.  
+  
+(6. Click the top right Combobox  
+  
+7. Select one of the modes  
+  
+8. Send a request to elasticSearch with the current location. 
+  
+9. Get the result from elasticSearch.) 
+  
+10. Show a map related to chosen mode in screen  
+  
+11. Click an account shows in the map  
+  
+12. Shows a submenu right on that account  
+  
+13. Click "Add" button in submenu  
+  
+14. Send following request to chosen account  
+   
 **Exceptions:** 
   
+1. Toast a message, if there is no Internet connection  
   
-## UC09   
-**Use Case Name:** Delete a mood  
+## UC09.01   
+**Use Case Name:** Delete a mood in View/Edit activity  
   
 **Primary Actor:** User  
   
 **Goal:** Delete a mood  
   
-**Trigger:** Click the delete button in View/Edit activity or hold click for the mood.  
+**Trigger:** Click the delete button in View/Edit activity    
   
 **Precondition:**  There is at least one mood in current account's mood list.  
   
-**Postcondition:**  A mood is removed from this account on elasticSearch.  
+**Postcondition:**  A mood is removed from this account  
   
-**Basic Flow:**   
+**Basic Flow:**  
+  
+1. (User create a new account)   
+  
+2. (User login)  
+  
+3. Click the mood which user wants to delete in the mood list  
+  
+4. Show mood detail  
+  
+5. Click delete button  
+  
+6. Delete that mood from user's account  
+  
+7. Back to Main page  
   
 **Exceptions:**  
   
-***
+1. Toast a message if there is no Internet Connection  
+  
+## UC09.02   
+**Use Case Name:** Delete a mood by holding click on the mood in mood list  
+  
+**Primary Actor:** User  
+  
+**Goal:** Delete a mood  
+  
+**Trigger:** Click the delete button hold click for the mood.  
+  
+**Precondition:**  There is at least one mood in current account's mood list.  
+  
+**Postcondition:**  A mood is removed from this account   
+  
+**Basic Flow:**   
+  
+1. (User create a new account)   
+  
+2. (User login)  
+  
+3. App show the list of moods on Main page  
+  
+4. User hold click the mood he/she wants to delete  
+  
+5. Pop out an dialog asking if the user wants to delete  
+  
+6. Select "Yes" -> Delete that mood from the account. "No" -> Back to Main page without doing anything  
+  
+  
+**Exceptions:**  
+  
+1. Push the delete command to toSync if there is no Internet connection  
    
   
 ## UC10.01  
@@ -507,7 +582,7 @@
   
 **Goal:** Show a list of unreplied requests   
   
-**Trigger:**   
+**Trigger:**  User Clicks "See who add me button"  
   
 **Precondition:**  N/A  
   
@@ -515,7 +590,21 @@
   
 **Basic Flow:**   
   
+1. (User creates an account)  
+  
+2. (User login)  
+  
+3. Click 'Friends' on Main page  
+  
+4. Click 'See who added who added me'  
+  
+5. App shows a list of accounts who sent the following request to user  
+  
 **Exceptions:**  
+  
+1. Internet Issues  
+  
+2. Show an empty list if there is no new following request  
   
   
 ## UC10.02  
@@ -529,28 +618,100 @@
   
 **Precondition:**  User received at least one friend request  
   
-**Postcondition:**  Approved account is added to user's friend list.  
+**Postcondition:**  Approved account is added to user's friend list. Also user is added to approved account's friend list
   
 **Basic Flow:**   
   
-**Exceptions:**  
+1. (User creates an account)  
   
+2. (User login)  
+  
+3. Click 'Friends' on Main page  
+  
+4. Click 'See who added who added me'  
+  
+5. App shows a list of accounts who sent the following request to user  
+  
+6. User click the request he/she wants to process  
+  
+7. App show details about the requesting account  
+  
+8. User clicks 'Approve' button  
+  
+9. Approved account is added to user's friend list. Also user is added to approved account's friend list  
+
+10. Delete this request     
+  
+11. Back to show a list of accounts who sent the following request to user  
+  
+**Exceptions:**  
+1. Toast message when no Internet connection  
+    
   
 ## UC10.03  
-**Use Case Name:** Disapprove friend request    
+**Use Case Name:** Disapprove Friend request    
 
 **Primary Actor:** User  
   
-**Goal:** Approve friend request   
+**Goal:** Disapprove friend request   
   
-**Trigger:** Click 'Approve' button  
+**Trigger:** Click 'Deny' button  
   
 **Precondition:**  User received at least one friend request  
   
-**Postcondition:**  Approved account is added to user's friend list.  
+**Postcondition:**  Delete this friend request from this account    
   
-**Basic Flow:**   
+**Basic Flow:**  
+  
+1. (User creates an account)  
+  
+2. (User login)  
+  
+3. Click 'Friends' on Main page  
+  
+4. Click 'See who added who added me'  
+  
+5. App shows a list of accounts who sent the following request to user  
+  
+6. User click the request he/she wants to process  
+  
+7. App show details about the requesting account  
+  
+8. User clicks 'Deny' button  
+
+10. Delete this request     
+  
+11. Back to show a list of accounts who sent the following request to user  
   
 **Exceptions:**  
+  
+1. Toast message when no Internet connection  
 
-tosync
+  
+## UC11    
+**Use Case Name:** Sync  
+
+**Primary Actor:** App  
+  
+**Goal:** Sync offline changes to online database when their is an Internet connection   
+  
+**Trigger:** Once app detect the Internet connection    
+  
+**Precondition:**  There is at least one change pushed to Sync  
+  
+**Postcondition:**  Updated the online database by local changes about mood  
+  
+**Basic Flow:**  
+  
+1. App detect if there is any local changes  
+  
+2. If there is, save the changes to elasticSeach, If no, do nothing  
+  
+3. Delete local changes which pushed to sync  
+  
+**Exceptions:**  
+  
+1. Lose connection while syncing  
+  
+2. Do not do anything if there is no offline changes  
+  
