@@ -50,10 +50,20 @@ This page allows users to input the details of a new Mood event, including the e
 ![](https://github.com/CMPUT301W17T05/MoodMobile/blob/master/screenshots/following_list.png)
 
 
-![](https://github.com/CMPUT301W17T05/MoodMobile/blob/master/screenshots/add_friend.png)
+![](https://github.com/CMPUT301W17T05/MoodMobile/blob/master/screenshots/add_new_friend.png)
+
 
 
 This page contains a list of the most recent mood events of the participants you are granted to follow. Users are allowed to filter the following Mood list by checking one or more of the filter conditions: -in recent week, -by * type, -with word, then the list of Moods events will be updated to the filtered Moods. Users are allowed to search another user by username and send a request to ask to follow their most recent mood event by tapping "Add a New Friend" button. The menu bar allows users to access the[Main page](#main-page) and the [Map View](#map-view).
+
+![](https://github.com/CMPUT301W17T05/MoodMobile/blob/master/screenshots/added_me.png)
+This page shows a list of people who desire to follow you. 
+You can simply tap on any person in the list in order to view a more detailed profile of them. 
+
+
+
+![](https://github.com/CMPUT301W17T05/MoodMobile/blob/master/screenshots/guest_profile.png)
+This screen shows the profile of a person who has requested to follow you. Here, you can see what their lasted mood or location is, their username, and have the option to allow or deny them the ability to follow you.
 
 
 ***
