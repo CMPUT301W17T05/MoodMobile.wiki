@@ -33,6 +33,7 @@
     * Moods whose message contains a given word.
 * The list of mood events should contain the time, username, and mood.
 * Selecting any mood will display all available information for the mood (new activity?).
+* Start work on offline synchronization procedure.
 
 
 **Phase 3 (Estimated completion date: March 22, 2017)**
