@@ -9,38 +9,38 @@
    
 **Trigger:**  User clicks the profile picture  
   
-**Precondition:** User already has an account and logged in.  
+**Precondition:** User already has an account and logged in 
   
-**Postcondition:**  The profile setting is updated.
+**Postcondition:**  The profile setting is updated
   
 **Basic Flow:**  
   
-1. (User create a new account)   
+1. (User creates a new account)   
   
 2. User login  
   
 3. Click 'Edit Profile' button  
   
-4. User views the current profile setting and be able to change it  
+4. User views the current profile settings and can change parameters
   
 5. Click 'Save' button  
   
-6. Check if the Internet is connected  
+6. Check if the is a connection to the Internet 
   
-7. If the Internet is connected, then save the changes to elasticSearch.  
+7. If there is a connection, then save the changes to elasticSearch  
   
-8. If the Internet does not exist, then toast a message 'No Internet' and remain this page.  
+8. If there is no connection, then toast a message 'No Connection' and remain on this page
     
 **Exceptions:**  
-1. User wiped the name without input a valid new one.  
-2. No Internet.
+1. User wiped the name without input a valid new one  
+2. No Internet connection
   
 ## UC01.02  
-**Use Case Name:** Changeing profile picture  
+**Use Case Name:** Changing profile picture  
   
 **Primary Actor:** User  
   
-**Goal:** update the profile picture  
+**Goal:** Update the profile picture  
    
 **Trigger:**  User clicks the profile picture  
   
@@ -50,7 +50,7 @@
   
 **Basic Flow:**  
   
-1. (User create a new account)   
+1. (User creates a new account)   
   
 2. User login  
   
@@ -60,15 +60,15 @@
   
 5. Click 'Select local file'  
   
-6. User select a local picture  
+6. User selects a local picture or takes a picture
   
 7. Click 'Save' button  
   
 8. Check if the Internet is connected  
   
-9. If the Internet is connected, then save the changes to elasticSearch.  
+9. If there is a connection, then save the changes to elasticSearch.  
   
-10. If the Internet does not exist, then toast a message 'No Internet' and go back to profile setting page.  
+10. If there is no connection, then toast a message 'No Internet' and go back to profile setting page.  
     
 **Exceptions:**  
 1. The selected picture is too big. Make a related toast and go back to profile setting page.  
@@ -85,13 +85,13 @@
   
 **Trigger:**  User clicks add—new mood button in the main activity.  
   
-**Precondition:**  User already logged in an account.  
+**Precondition:**  User already logged into an account.  
   
 **Postcondition:**  A new Mood related to this account is stored.   
   
 **Basic Flow:**  
   
-1. (User create a new account)   
+1. (User creates a new account)   
   
 2. (User login)  
   
@@ -99,15 +99,15 @@
   
 4. Set the current mood by selecting from a list of options.  
   
-5. click publish  
+5. Click 'Publish' button 
   
-6. Check if the Internet exists.  
+6. Check if the Internet is connected
   
 7. Check if user select 'Attach the location'. If so, attach the location into mood.  
   
-8. If the Internet exists, then save the new mood related to the current account to elasticSearch  
+8. If there is a connection, then save the new mood related to the current account to elasticSearch  
   
-9. If the Internet does not exist, then save the new mood related to the current account to local and put it to toSync().
+9. If there is no connection, then save the new mood related to the current account to local and put it to toSync().
   
 10. Return to Main page  
   
@@ -129,25 +129,27 @@
   
 **Basic Flow:**  
   
-1. (User create a new account)   
+1. (User creates a new account)   
   
 2. (User login)  
   
 3. Click 'Add New Mood' button  
   
-4. Click 'Add an image'    
+4. Click 'Add an image' button
   
-5. User select an image
+5. User selects an image or takes a picture
   
-6. click 'Choose this'
+6. Click 'Choose this' button
+
+7. Check the size of the selected image
    
-7. Save this image to cache  
+8. Save this image to cache if it is not too large
   
-10. Return to 'Add a new mood' Activity    
+9. Return to 'Add a new mood' Activity    
   
 **Exceptions:**  
 1. User is not able to click 'Choose this' if he/she does not select a picture  
-2. Compress the image if it's too big    
+2. Image selected is too large. Toast a message 'Selected image too large' and return to the 'Add a new mood' Activity
   
 
 ## UC03  
@@ -155,7 +157,7 @@
   
 **Primary Actor:** User  
   
-**Goal:**  To View, edit a Mood and save changes.
+**Goal:**  To view or edit a Mood and save changes.
   
 **Trigger:**  Click the mood in the list and transfer to View/Edit mood activity.
   
@@ -165,7 +167,7 @@
   
 **Basic Flow:**  
   
-1. (User create a new account)   
+1. (User creates a new account)   
   
 2. (User login)  
   
@@ -173,13 +175,13 @@
   
 4. Show current mood and be able to change it.  
 
-5. User update the detail of the mood  
+5. User updates the detail of the mood  
   
-5. click save button.  
+5. click 'Save' button.  
   
-6. If the Internet exists, then save the updated mood related to the current account to elasticSearch  
+6. If there is an Internet connection, save the updated mood related to the current account to elasticSearch  
   
-7. If the Internet does not exist, then save the updated mood related to the current account to cache and put it to toSync().  
+7. If there is not an Internet connection, then save the updated mood related to the current account to cache and put it to toSync().  
   
 **Exceptions:**  
 1. Not able to click, when no mood in moodlist  
@@ -202,15 +204,16 @@
   
 1. Type the Username  
   
-2. Click login button  
+2. Click 'Login' button  
+
+3. Check if login successful 
   
-3. Check if login successful  
-  
-4. If successful, bring the user to main page. If not, pop a message and remain in the Login page. 
+4. If successful, bring the user to main page. If not, pop a message and remain on the Login page. 
   
 **Exception:**  
   
-1. Pop a message when the account to log in is not created   
+1. Pop a message when the account to log in is not created
+2. No Internet connection. Create a message 'No Connection' and remain on page
   
  
 
@@ -229,7 +232,7 @@
   
 **Basic Flow:**  
   
-1. Click 'create an account' in login Activity  
+1. Click 'Create an Account' in login Activity  
   
 2. Type the Username  
   
@@ -237,17 +240,15 @@
   
 4. Check Validation from elasticSearch  
   
-5. If valid, save the new username to elasticSearch. If not, pop "Account name exists" and remain in this page.  
+5. If valid, save the new username to elasticSearch. If not, pop "Account name exists" and remain on this page.  
   
-6. Return login Activity  
+6. Return to login Activity  
   
 **Exceptions:**  
   
 1. Pop 'Account name exists' when account already exists in elasticSearch  
   
-2. Internet Issue  
-  
-  
+2. Internet Issue, pop a message 'No Connection" and remain on the page
   
   
 ## UC05  
@@ -269,17 +270,17 @@
   
 2. User login  
   
-3. Click the filter combo box, then
+3. Check the 'Recent Week' box to filter moods posted in the last week
   
-4. Click the filter type.  
+4. Change the 'State' drop-down list to filter by a particular mood 
   
-5. Set filter's word  
+5. Set filter's text field to filter by a particular keyword  
   
-4. Show the filtered mood list  
+6. Show the filtered mood list  
   
   
 **Exceptions:**  
-1. Filter's word is too long.
+1. Filter's word is too long
   
   
 ## UC06.01  
@@ -297,7 +298,7 @@
   
 **Basic Flow:**  
   
-1. (User create a new account)   
+1. (User creates a new account)   
   
 2. (User login)  
   
@@ -307,6 +308,7 @@
   
 **Exceptions:**  
 1. Show an empty list if there is no following account.
+2. No Internet connection, pop a message 'No Connection' and remain on page
    
 ## UC06.02   
 **Use Case Name:** Filter following mood   
@@ -323,7 +325,7 @@
   
 **Basic Flow:**  
   
-1. (User create a new account)   
+1. (User creates a new account)   
   
 2. (User login)  
   
@@ -359,7 +361,7 @@
   
 **Basic Flow:** 
    
-1. (User create a new account)   
+1. (User creates a new account)   
   
 2. (User login)  
   
@@ -383,9 +385,9 @@
   
 1. No Internet  
   
-2. invalid account Name  
+2. Invalid account Name  
   
-3. requested following account already in current account's following list  
+3. Requested following account already in current account's following list  
   
   
 ## UC08.01  
@@ -403,17 +405,17 @@
   
 **Basic Flow:**  
   
-1. (User create a new account)   
+1. (User creates a new account)   
   
 2. (User login)  
   
 3. Click map button  
   
-4. Send a request to elasticSearch with the current location.  
+4. Send a request to elasticSearch with the current location and range.
   
 5. Get the result from elasticSearch.  
   
-6. Show a map with the user as the center. The nearby accounts and their current mood are pinged on the map.  
+6. Show a map with the user as the center. The nearby accounts and their current mood are pinged on the map  
       
 **Exceptions:**  
   
@@ -441,15 +443,15 @@
   
 3. Click map button  
   
-4. Send a request to elasticSearch with the current location.  
+4. Send a request to elasticSearch with the current location and range  
   
-5. Get the result from elasticSearch.  
+5. Get the result from elasticSearch  
   
 6. Click the top right Combobox  
   
 7. Select one of the modes  
   
-8. Send a request to elasticSearch with the current location. 
+8. Send a request to elasticSearch with the current location and range. 
   
 9. Get the result from elasticSearch. 
   
@@ -527,8 +529,10 @@
 5. Click delete button  
   
 6. Delete that mood from user's account  
+
+7. If no Internet connection, send the delete request to toSync()
   
-7. Back to Main page  
+8. Back to Main page  
   
 **Exceptions:**  
   
@@ -549,7 +553,7 @@
   
 **Basic Flow:**   
   
-1. (User create a new account)   
+1. (User creates a new account)   
   
 2. (User login)  
   
