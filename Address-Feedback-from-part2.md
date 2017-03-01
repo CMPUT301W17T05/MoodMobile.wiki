@@ -29,7 +29,7 @@ There should be more details? Not all user cases are covered.
 
 Great, but try to experiment with syncing in first two weeks. You need to use an interface (repository pattern) instead of direct implementation of a class that works with elasticSearch. We can discuss this on a lab.
 
-
+***
 ### Addressing Feedback
 
 1. fixed grammar errors in Requirements Specification (uppercase/lowercase, button name in quotes, etc..)
