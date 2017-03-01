@@ -42,8 +42,15 @@ This page allows users to input the details of a new Mood event, including the e
 
 
 ***
+### View and Edit a Mood
 
 
+![](https://github.com/CMPUT301W17T05/MoodMobile/blob/master/screenshots/view_edit_mood.png)
+
+
+This page contains the information of of a Mood event, including emotional states, social situation, a text of reason why, a image of reason why, and the most recent modified time and location of this Mood if available. Users are allowed to changes the contents of the Mood. Click the "Save" button can save all the changes. 
+
+***
 ### Following List
 
 
