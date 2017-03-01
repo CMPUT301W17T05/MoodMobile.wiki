@@ -32,5 +32,7 @@ Great, but try to experiment with syncing in first two weeks. You need to use an
 
 ### Addressing Feedback
 
-
-//TODO
+1. fixed grammar errors in Requirements Specification (uppercase/lowercase, button name in quotes, etc..)
+2. Off-line behaviour was added on some use cases.
+3. UC08.01, UC08.02 A search range of 5 km was set.
+4. UC09.01, Toast a message if there is no Internet Connection.
