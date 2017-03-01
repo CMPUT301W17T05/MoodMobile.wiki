@@ -7,7 +7,7 @@
   
 **Goal:** Be able to set details about an account's profile  
    
-**Trigger:**  User clicks the profile picture  
+**Trigger:**  User clicks the "Edit Profile" button
   
 **Precondition:** User already has an account and logged in 
   
