@@ -17,6 +17,8 @@ Change ‘activity’ to ‘Activity’.
 * The intent of MoodContent interface is not clear, so add a description for it.
 
 ***
+### Improvement
+
 1. Changed field names for consistency.
 2. Added return values for methods.
 3. Connected MainPage and FllowingList to MoodController.
