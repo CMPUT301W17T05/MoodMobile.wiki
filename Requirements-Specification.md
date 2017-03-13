@@ -185,7 +185,37 @@
   
 **Exceptions:**  
 1. Not able to click, when no mood in moodlist  
+
+
+## UC03.01
+**Use Case Name:** Delete a Mood  
+  
+**Primary Actor:** User  
+  
+**Goal:**  To remove a mood from the listview, and remove the mood from being stored on the server
+  
+**Trigger:**  Long click the mood in the list.
+  
+**Precondition:**  There is at least one mood in that list.
+  
+**Postcondition:**  One mood is deleted and synced with elasticSearch when Internet exists.
+  
+**Basic Flow:**  
+  
+1. (User creates a new account)   
+  
+2. (User login)  
+  
+3. Long click the mood which needs to be deleted.  
+  
+4. If there is an Internet connection, deleted the selected mood related to the current account from elasticSearch.  
+  
+5. If there is not an Internet connection, then delete the selected mood related to the current account to cache and put it to toSync().  
+  
+**Exceptions:**  
+1. Not able to click, when no mood in moodlist  
     
+
   
 ## UC04.01  
 **Use Case Name:** Login  
