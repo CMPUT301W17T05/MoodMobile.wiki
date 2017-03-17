@@ -54,7 +54,7 @@
     * Save the user's mood events in a file, when offline.
     * Post the saved mood events to the database when the connectivity is regained.
 
-**Additional features to include with the final prototype, time permitting**
+**Additional features to include with the final prototype, time permitting (WOW factors)**
 * Additional moods, in addition to the ones listed above, with the emoticons and colors.
 * When selecting a mood event, it expands to show additional information, and selecting again collapses it.
 * Allow users to add an optional profile picture.
