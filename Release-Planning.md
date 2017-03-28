@@ -60,3 +60,5 @@
 * Allow users to add an optional profile picture.
 * Allow users to unfollow any user they are currently following.
 * Allow user to select a picture from their gallery, or take a photo when attaching photos to posts.
+* Different Mood events in MapView is represented by different colors.
+* Click on a marker in MapView can view the detail of the Mood event.
