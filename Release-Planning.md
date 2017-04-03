@@ -37,9 +37,9 @@
 
 
 **Phase 3 (Estimated completion date: March 22, 2017)**
-* Users can search for other users and follow their mood history, if the user allows them.
-* Create a list of mood events from users being followed, having the same format as the user's mood history.
-* Have a filter for the mood events of followed users, with the same options as the filter for the user's mood history.
+* ~~Users can search for other users and follow their mood history, if the user allows them.~~
+* ~~Create a list of mood events from users being followed, having the same format as the user's mood history.~~
+* ~~Have a filter for the mood events of followed users, with the same options as the filter for the user's mood history.~~
 * ~~Allow users to attach a photo to their mood events~~
     * ~~All photos must be under 65536 bytes for storage purposes.~~
     * ~~Photos are converted to a bitmap and stored in the database.~~
@@ -47,18 +47,20 @@
 
 **Phase 4 (Estimated completion date: March 31, 2017)**
 * ~~Add option of users to attach geographical location to mood events.~~
-* Display a map with moods that is populated with the user's mood events that have locations.
-* Display a map with moods and usernames that is populated from the user's following list.
-* Display all recent mood events of users that are within 5 km of the users current location.
-* Have offline capabilities, which make any changes made offline to be synced when the user gains connectivity.
-    * Save the user's mood events in a file, when offline.
-    * Post the saved mood events to the database when the connectivity is regained.
+* ~~Display a map with moods that is populated with the user's mood events that have locations.~~
+* ~~Display a map with moods and usernames that is populated from the user's following list.~~
+* ~~Display all recent mood events of users that are within 5 km of the users current location.~~
+* ~~Have offline capabilities, which make any changes made offline to be synced when the user gains connectivity.~~
+    * ~~Save the user's mood events in a file, when offline.~~
+    * ~~Post the saved mood events to the database when the connectivity is regained.~~
 
 **Additional features to include with the final prototype, time permitting (WOW factors)**
+* ~~Allow users to add an optional profile picture.~~
+* ~~Allow user to select a picture from their gallery, or take a photo when attaching photos to posts.~~
+* ~~Different Mood events in MapView is represented by different colors.~~
+
+**Future features to implement**
 * Additional moods, in addition to the ones listed above, with the emoticons and colors.
 * When selecting a mood event, it expands to show additional information, and selecting again collapses it.
-* Allow users to add an optional profile picture.
 * Allow users to unfollow any user they are currently following.
-* Allow user to select a picture from their gallery, or take a photo when attaching photos to posts.
-* Different Mood events in MapView is represented by different colors.
 * Click on a marker in MapView can view the detail of the Mood event.
