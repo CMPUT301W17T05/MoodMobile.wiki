@@ -331,10 +331,12 @@
 1. (User creates a new account)   
   
 2. (User login)  
+
+3. User presses menu button on phone to bring out detailed menu
   
-3. Click the 'Friends' button.  
+4. Click the 'Following' button.  
   
-4. Show a list of following accounts with their current mood.  
+5. Show a list of following accounts with their current mood.  
   
 **Exceptions:**  
 1. Show an empty list if there is no following account.
@@ -358,18 +360,22 @@
 1. (User creates a new account)   
   
 2. (User login)  
+
+3. Click actionbar button to bring out menu.  
+
+4. Click the 'Following' button.  
   
-3. Click the 'Friends' button.  
+5. Show a list of following accounts with their current mood.  
   
-4. Show a list of following accounts with their current mood.  
+6. Press menu button on phone.
+
+7. Press 'Filter Moods'  
   
-5. Click the Combobox after 'By type'  
+8. Select a type of mood filter 
   
-6. Select a type  
+9. Press "Filter" 
   
-7. Input in the Textbox after 'With Word'  
-  
-8. Show following accounts with their current mood in the list which fits the filter.  
+10. The screen will now show the newly filtered moods. 
   
 **Exception:**  
   
@@ -394,22 +400,16 @@
 1. (User creates a new account)   
   
 2. (User login)  
+
+3. Click actionbar button. 
   
-3. Click 'Add Friend' button.  
+4. Click 'Requests'.  
   
-4. User types the name of the account  
+5. User enters the name of the account he would like to follow  
+
+6. Click 'Send a following request' button.  
   
-5. Click 'Send a following request' button.  
-  
-6. Send the name and do the search from elasticSearch  
-  
-7. Get the result from elasticSearch  
-  
-8. Check the result  
-  
-9. Send the following request if it pass the check  
-  
-10. Back to 'Add friend' Activity  
+7. A message - "Following request sent to [username]" will be displayed
   
 **Exceptions:**  
   
